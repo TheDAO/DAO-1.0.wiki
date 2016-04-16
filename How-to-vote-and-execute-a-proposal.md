@@ -17,7 +17,7 @@ As a helper to the voter, there exist a function called `checkProposalCode`. Thi
 * `amount`
 * `transactionData`
 
-If the `recipient`,  the `amount` and the `transactionData` match the proposal ID, the function will return `true`| , otherwise it will return `false` (in Mist this denoted with `code checks out`). This will be used to verify that the proposal ID matches what the DAO token holder thinks they are voting on.
+If the `recipient`,  the `amount` and the `transactionData` match the proposal ID, the function will return `true`, otherwise it will return `false` (in Mist this denoted with `code checks out`). This will be used to verify that the proposal ID matches what the DAO token holder thinks they are voting on.
 
 ### Executing
 

@@ -32,7 +32,7 @@ In the case of a new Curator proposal, it does nothing but closing the proposal 
 
 ### Remark
 
-There are tow possible reasons why it may be impossible to execute a proposal.
+There are two possible reasons why it may be impossible to execute a proposal:
 
 1. The deposit can not be payed back, because the creator of the proposal is a contract with a fallback function that consumer more than 9000 gas.
 

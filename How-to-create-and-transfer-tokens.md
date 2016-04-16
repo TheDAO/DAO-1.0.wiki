@@ -5,6 +5,7 @@ The DAO code has implemented the Standard Token: https://github.com/ethereum/EIP
 Tokens are created by sending ether to the DAO during the creation period. There is different ether/token creation ration during the period, as specified in the white paper section 5.
 
 There are two ways to create those tokens.
+
 1. Sending ether directly to the DAO contract without calling any function (no data attached to the transaction, simple value transfer). In this case the sender of the transaction will be the owner of the newly created tokens.
 
 2. Calling the `buyTokenProxy` function. This function has an address as input parameter. This address will be the owner of the tokens. 

@@ -6,7 +6,7 @@ This function has 2 parameters:
 * `proposalID` The ID of the proposal.
 * `supportsProposal` A boolean (yes/no) on whether the voter supports the proposal or not.
 
-A vote can only be done once and cannot be changed. After the debating period of the proposal it is not possible to vote on it. Additionally the tokens belonging to the address of the sender of the transaction are blocked (can not be transferred) until the end of the debating period to prevent multiple votes on the same proposal by the same tokens.
+A vote can only be done once and cannot be changed. After the debating period of the proposal it is not possible to vote on it. Additionally the tokens belonging to the address of the sender of the transaction are blocked (cannot be transferred) until the end of the debating period to prevent multiple votes on the same proposal by the same tokens.
 
 Proposal can be viewed using the public `proposals` array which is visualized in the Mist Wallet. There one can view the parameters of a given proposal by providing the proposal ID. Those parameters are: `recipient`, `amount`, `description`, `votingDeadline`, `open`, `proposalPassed`, `proposalHash`, `proposalDeposit`, `newCurator`, `splitData`, `yea`, `nay`, `votedYes`, `votedNo` and `creator`. The definition of those can be read in the white paper section 6.3.
 

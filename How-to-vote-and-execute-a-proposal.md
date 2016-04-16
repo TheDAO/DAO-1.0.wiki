@@ -28,15 +28,15 @@ After the debating period is over, everyone can call the function `executePropos
 
 The function checks whether the voting deadline has passed and that the \verb|transactionData| matches the proposal ID. Then it checks whether the quorum has been met (see Eq. \ref{minQuorum}) and if the proposal had a majority of support. If this is the case, it executes the proposal and refunds the 
 proposal deposit. If the quorum has been achieved, but the proposal was declined by the majority of the voters, the proposal deposit is refunded and the proposal closes.
-In the case of a new Curator proposal, it does nothing but closing the proposal in the case 27 days have passed after the end of the debating period.
+In the case of a new Curator proposal, it does nothing but closes the proposal when 27 days have passed after the end of the debating period.
 
 ### Remark
 
 There are two possible reasons why it may be impossible to execute a proposal:
 
-1. The deposit can not be payed back, because the creator of the proposal is a contract with a fallback function that consumer more than 9000 gas.
+1. The deposit cannot be payed back, because the creator of the proposal is a contract with a fallback function that consumes more than 9000 gas.
 
 2. The function called by executing the proposed transaction throws an exception for whatever reason.
 
-Token holders should not vote on proposals where this could happen. But in case it does happen, there exists a `emergencyCloseProposal` function, which takes the proposal ID as parameter and closes the proposal. This function can only be called 5 days after the end of the voting deadline.
+Token holders should not vote on proposals where either of the above could happen. But in case one does, there exists a `emergencyCloseProposal` function, which takes the proposal ID as parameter and closes the proposal. This function can only be called 5 days after the end of the voting deadline.
 

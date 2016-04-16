@@ -1,5 +1,5 @@
 A proposal is used to propose a transaction or to start a split of the DAO (= choosing a new curator).
-This is done by calling the `NewProposal` function (link: how to call a function TODO), which has 6 parameters you need to set:
+This is done by calling the `NewProposal` function, which has 6 parameters you need to set:
 
 * `recipient` The recipient of the transaction. This is an address, which can only be the address of the DAO itself, the curator or an address on the whitelist `allowedRecipients`. Any other address is not allowed and will block you from creating a new proposal. The whitelist is curated by the curator, and only he can add/remove addresses to/from that list.
 The only exception to this rule is a proposal for a new curator. In this case the `recipient` is the address of the new curator (typically a multi signature account of trusted people)

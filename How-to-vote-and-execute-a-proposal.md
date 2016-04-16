@@ -6,9 +6,9 @@ This function has 2 parameters:
 * `proposalID` The ID of the proposal.
 * `supportsProposal` A boolean (yes/no) on whether the voter supports the proposal or not.
 
-A vote can only be done once and con not be changed. After the debating period of the proposal it is not possible to vote on it. Additionally the tokens belonging to the address of the sender of the transaction are blocked (can not be transferred) until the end of the debating period to prevent multiple votes on the same proposal by the same tokens.
+A vote can only be done once and cannot be changed. After the debating period of the proposal it is not possible to vote on it. Additionally the tokens belonging to the address of the sender of the transaction are blocked (can not be transferred) until the end of the debating period to prevent multiple votes on the same proposal by the same tokens.
 
-Proposal can be viewed using the public `proposals` array which is visualized in the Mist Wallet. There one can view the parameters of a given proposal by providing the proposal ID. Those parameters are: `recipient`, `amount`, `description`, votingDeadline`, `open`, `proposalPassed`, `proposalHash`, `proposalDeposit`, `newCurator`, `splitData`, `yea`, `nay`, `votedYes`, `votedNo` and `creator`. The definition of those can be read in the white paper section 6.3.
+Proposal can be viewed using the public `proposals` array which is visualized in the Mist Wallet. There one can view the parameters of a given proposal by providing the proposal ID. Those parameters are: `recipient`, `amount`, `description`, `votingDeadline`, `open`, `proposalPassed`, `proposalHash`, `proposalDeposit`, `newCurator`, `splitData`, `yea`, `nay`, `votedYes`, `votedNo` and `creator`. The definition of those can be read in the white paper section 6.3.
 
 As a helper to the voter, there exist a function called `checkProposalCode`. This function is used to check that a certain proposal ID matches a certain transaction. The parameters of the function are:
 
@@ -38,5 +38,5 @@ There are tow possible reasons why it may be impossible to execute a proposal.
 
 2. The function called by executing the proposed transaction throws an exception for whatever reason.
 
-Token holders should not vote on proposals where this could happen. But in case it does happen, there exists a `emergenyCloseProposal` function, which takes the proposal ID as parameter and closes the proposal. This function can only be called 5 days after the end of the voting deadline.
+Token holders should not vote on proposals where this could happen. But in case it does happen, there exists a `emergencyCloseProposal` function, which takes the proposal ID as parameter and closes the proposal. This function can only be called 5 days after the end of the voting deadline.
 

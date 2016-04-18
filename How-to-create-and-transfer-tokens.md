@@ -8,7 +8,7 @@ There are two ways to create those tokens.
 
 1. Sending ether directly to the DAO contract without calling any function (no data attached to the transaction, simple value transfer). In this case the sender of the transaction will be the owner of the newly created tokens.
 
-2. Calling the `buyTokenProxy` function. This function has an address as input parameter. This address will be the owner of the tokens. 
+2. Calling the `createTokenProxy` function. This function has an address as input parameter. This address will be the owner of the tokens. 
 
 Example data: In the case I would like to create tokens owned by the address: `0x112233445566778899aabbccddeeff0011223344`, I would send a transaction to the DAO contract with the data:
 `0xbaac5300000000000000000000000000112233445566778899aabbccddeeff0011223344` (for another address, replace the last 40 characters with your address). 

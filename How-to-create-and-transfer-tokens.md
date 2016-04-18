@@ -11,7 +11,7 @@ There are two ways to create those tokens.
 2. Calling the `buyTokenProxy` function. This function has an address as input parameter. This address will be the owner of the tokens. 
 
 Example data: In the case I would like to create tokens owned by the address: `0x112233445566778899aabbccddeeff0011223344`, I would send a transaction to the DAO contract with the data:
-`0x13d4bc24000000000000000000000000112233445566778899aabbccddeeff0011223344` (for another address, replace the last 40 characters with your address). 
+`0xbaac5300000000000000000000000000112233445566778899aabbccddeeff0011223344` (for another address, replace the last 40 characters with your address). 
 
 This is particular useful when sending ether stored by an exchange, who typically holds the private keys of your sender account. This way one could create an ethereum account, owning the private keys, and send ether from an exchange adding the above described data, in order to own the DAO token yourself.
 

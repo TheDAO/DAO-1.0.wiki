@@ -38,4 +38,4 @@ There are two possible reasons why it may be impossible to execute a proposal:
 
 2. The function called by executing the proposed transaction throws an exception for whatever reason.
 
-Token holders should not vote on proposals where either of the above could happen. But in case one does, there exists a `emergencyCloseProposal` function, which takes the proposal ID as parameter and closes the proposal. This function can only be called 5 days after the end of the voting deadline.
+Token holders should not vote on proposals where either of the above could happen. But in case one does, the proposal will close when `executeProposal` is called 10 days after the voting deadline.

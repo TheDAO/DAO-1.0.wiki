@@ -1,4 +1,8 @@
-# Prerequisites
+# Deploying the DAO contracts from a CLI
+
+This is short guide in how you can deploy the DAO contracts if you are comfortable around a terminal, and can type a few commands. For a UI-only detailed guide [look here](How-To-Deploy-A-DAO-[non-devs])
+
+## Prerequisites
 
 You will need to have:
 

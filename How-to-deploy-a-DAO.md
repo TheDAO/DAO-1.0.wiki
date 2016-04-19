@@ -1,6 +1,6 @@
 Technically, the smart contracts need to be compiled using the solidity compiler (https://github.com/ethereum/solidity) and the resulting bytecode, appended with the construction parameters using the ethereum contract ABI (https://github.com/ethereum/wiki/wiki/Ethereum-Contract-ABI), needs to be set as the data field of a transaction with no receiver specified (empty array, not zero), which needs to be sent to the ethereum network.
 
-There are many ways to do this, but the simplest is using the latest Mist Wallet release (https://github.com/ethereum/mist/releases). There one can got to "Contracts" on the top right side and choose "deploy new contract". 
+There are many ways to do this, but the simplest is using the latest Mist Wallet release (https://github.com/ethereum/mist/releases). There one can go to "Contracts" on the top right side and choose "deploy new contract". 
 There one can place a copy of the following smart contracts (in that order): 
 
 * ManagedAccount.sol (https://github.com/slockit/DAO/blob/master/ManagedAccount.sol)

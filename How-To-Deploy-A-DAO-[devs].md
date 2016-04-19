@@ -78,4 +78,60 @@ From the above you should only keep the json part (the part inside the `[` and `
 
 ## Deploying the Contracts
 
-Here you have many choices to deploy the contract. One would be to simply use the MIST as shown in the [non-devs Tutorial step](How-To-Deploy-A-DAO-[non-devs]#4-deploy-the-dao_creator-contract)
+What is important to understand is that deploying the contracts is a two step process.
+
+1. One must first deploy an instance of the `DAO_Creator` contract.
+2. Once that is done, a `DAO` contract should be deployed with the address of the previously deployed `DAO_Creator` as a constructor argument.
+
+There are many choices regarding the method of deployment. One would be to simply use the [Mist](https://github.com/ethereum/mist) wallet as shown in this [non-devs Tutorial step](How-To-Deploy-A-DAO-[non-devs]#4-deploy-the-dao_creator-contract) and deploy both contracts only using the binary code ABI combination instead of the source.
+
+Since that is well covered in the other tutorial we will focus here on deploying them via the command line interface of an ethereum client. The end result is going to be the same.
+
+### Deploying DAO_Creator
+
+In the `geth cli` type the following in order, substituting `CREATOR_ABI` and `CREATOR_BIN` for the json ABI and binary you generated with solc as per the above steps.
+
+1.  `var creator_abi = CREATOR_ABI;`
+2.  `var creator_bin = 'CREATOR_BIN';`
+3.  `var creatorContract = web3.eth.contract(creator_abi);`
+4.  `var daoCreatorContract = creatorContract.new({from: web3.eth.accounts[0], data: creator_bin, gas: 4000000});`
+
+In the above you have to make sure that your account `web3.eth.accounts[0]` is unlocked and has enough eth.
+In the command line output you will see something like:
+```
+> var daoCreatorContract = creatorContract.new({from: web3.eth.accounts[0], data: creator_bin, gas: 4000000});I0420 00:37:20.795526 core/blockchain.go:959] imported 1 block(s) (0 queued 0 ignored) including 3 txs in 13.462901ms. #786251 [441a4574 / 441a4574]
+
+I0420 00:37:21.938507 eth/api.go:1150] Tx(0x46e61c63d8dd667cf113522f67d5c3a37b7e16e6e21922c661e9c7578a0df380) created: 0xa3bd72ef78f588a957f9a55994fd43f53f844314
+undefined
+> I0420 00:37:23.988029 core/blockchain.go:959] imported 1 block(s) (0 queued 0 ignored) including 0 txs in 3.471802ms. #786252 [83c4fed7 / 83c4fed7]
+```
+The address after 'created:' is the address of your new `DAO_Creator` contract. Remember it.
+
+### Deploying The DAO
+
+The DAO has several constructor parameters which are very important and we are going to explain here:
+
+- `curator`
+ Address of the curator (typical a multisig account)
+- `daoCreator`
+ Address of the DAO creator which was just created in the previous step
+- `proposalDeposit`
+ The amount (in wei) to be paid as a deposit for a proposal. After a vote in the community slack channel, it was decided that 2 Ether (2 * 10^18 Wei) would be a reasonable number.
+- `minTokensToCreate`
+ The minimum number of tokens (in its base unit) which need to be created during the creation phase (e.g. 5.000.000 DAO = 5 * 10^22 base unit DAO)
+-`closingTime`
+ The unix time at which the creation phase ends.
+- `privateCreation`
+ The only address which is allowed to create tokens. For a public DAO creation, this field is left empty.
+
+After you decide what values you want for you DAO then you can proceed with the CLI as before. Type the following in order substituting `DAO_ABI` and `DAO_BIN` for the json ABI and binary you generated with solc,`creator_address` with the address of the DAO creator contract generated in the previous step and all the variables of the constructor as mentioned above.
+
+1.  `var dao_abi = DAO_ABI;`
+2.  `var dao_bin = 'DAO_BIN';`
+3.  `var daoContract = web3.eth.contract(dao_abi);`
+4.  `var dao = daoContract.new(curator, creator_address, web3.toWei(proposalDeposit, "ether"), web3.toWei(minTokensToCreate, "ether"), closingTime, 0, {from: web3.eth.accounts[0], data: dao_bin, gas: 4000000});`
+
+
+As with the `DAO_Creator` step once you type in all 4 of the above commands and your transaction gets mined you will eventually see the address of your newly created DAO pop up in the command line output.
+
+Congratulations your DAO is now deployed. From there and on you can use that address and follow the rest of the tutorials on the sidebar to see how to interact with your DAO.

@@ -4,6 +4,11 @@ Deploying a DAO can seem very technical, and without a tutorial, it would be ver
 
 Together we can DAO-ify the world.
 
+To Do Wish List: 
+1. Add screen shots
+2. Add detail 
+3. Check for correctness grammatically and technically 
+
 ## Pre-requisites: 
 Understand how to work with the Ethereum Wallet on the Testnet and understand how to work with DAOs. It is HIGHLY recommended that you begin with [this blog post](https://blog.slock.it/take-the-first-steps-toward-becoming-a-dao-ninja-and-win-free-eth-1c795fa3d94e#.ufuvcxmqk) and at least get to "The WORK!" section. 
 
@@ -36,24 +41,21 @@ Technically, the DAO's smart contracts need to be compiled using a [Solidity Com
 
 If you didn't understand any of the above paragraph, that's ok! If you are a non-dev it is actually very easy to do the above steps thanks to Fabian Vogelsteller and Alex an de Sande's [Ethereum Wallet](https://github.com/ethereum/mist/releases). Once it is installed and synced, go to "Contracts" on the top right side and choose "Deploy New Contract". 
 
-There you can delete the default "MyContract" code in the "Solidity contract source code" field and paste in your text file created in Step 2. Scroll to the bottom of the wallet and click the blue "Deploy"  button to allow the Ethereum Wallet to do all the hard work for you. 
-
-You do not have to send any ETH when deploying the contract, gas will be taken from your account automatically when you input your password to decrypt your private key.
+There you can delete the default "MyContract" code in the "Solidity contract source code" field and paste in your text file created in Step 2. The Ethereum Wallet will freeze for a up to a minute or more on slower computers. This is normal. Be Patient! Let it think, this is a very complicated contract!
 
 ##4. Deploy the DAO_Creator Contract
 
 In step 3, the Ethereum Wallet compiled your DAO contract, but your DAO is not yet deployed. To store the code you created in step 2 immutably for the rest of time on a blockchain you will have to use the helper contract `DAO_Creator`.   
 
-On the right side you can pick a contract to be deployed. Choose `DAO_Creator` and again click the "Deploy" button. This will deploy the `DAO_Creator` contract to the blockchain. After the block with this transaction is mined, the address of the contract can be seen as the receiver in the "latest transaction" list (by clicking on the identicon of the address). Please copy this address and store it.
+On the right side you can pick a contract to be deployed. Choose `DAO_Creator` and scroll down to click the blue "Deploy" button. This will deploy the `DAO_Creator` contract to the blockchain. After the block with this transaction is mined, the address of the contract can be seen as the receiver in the "latest transaction" list (by clicking on the identicon of the address). Please copy this address and store it. I stored mine commented out at the top of the text file that holds my merged DAO smart contracts.
 
-##5. Repeat Step 3.
+##5. Deploy the DAO: Repeat Steps 3 and 4.
 
 Now that your customized `DAO_Creator` helper contract has been deployed on the blockchain, you can deploy your DAO. To do that you again need to compile your text file created in Step 2.  
 
-Go to "Contracts" on the top right side and choose "Deploy New Contract". There you can delete the default "MyContract" code in the "Solidity contract source code" field, paste in your text file, and scroll to the bottom of the wallet and click the blue "Deploy"  button.
+Go to "Contracts" on the top right side and choose "Deploy New Contract". There you can delete the default "MyContract" code in the "Solidity contract source code" field, paste in your text file.
 
-##6. Deploy the DAO
-Now we can go through the same steps as in Step 4 but instead of picking the `DAO_Creator` we pick the `DAO` contract. This contract need to be deployed with several constructor parameters which need to be set as mentioned in Step 1 with one addition:
+Now we can go through the same steps as in Step 4 but instead of picking the `DAO_Creator` we pick the `DAO` contract. This contract needs to be deployed with several constructor parameters which need to be set as mentioned in Step 1 with one addition:
 
 * `curator` The Ethereum address of the Curator for your DAO (typically a multisig wallet contract)
 * `dao creator` Address of the DAO creator which was just created in the previous step

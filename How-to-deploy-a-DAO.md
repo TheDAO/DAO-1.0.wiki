@@ -1,6 +1,6 @@
-# Deploying The DAO
+# Deploying a DAO
 
-Deploying the Standard DAO code is not at all difficult. Here we provide two different tutorials for you depending on how comfortable you feel around the command line.
+Deploying the Standard DAO code is actually VERY easy. Here we provide two different tutorials for you depending on how comfortable you feel around the command line.
 
 
 ###[Deploying a DAO the Short Way](How-To-Deploy-A-DAO-[devs])

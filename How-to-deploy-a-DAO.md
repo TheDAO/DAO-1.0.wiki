@@ -5,6 +5,6 @@ Deploying the Standard DAO code is not at all difficult. Here we provide two dif
 
 ###[Deploying a DAO the short way](How-To-Deploy-A-DAO-[devs])
   Follow this tutorial if you know how to use the command line and have some simple tools like `solc` and `geth`   installed.
-###[Deploying a DAO, for non developers](How-To-Deploy-A-DAO-[non-devs])
-   Follow this tutorial if you are only comfortable around UIs.
+###[Deploying a DAO, For Non-Developers](How-To-Deploy-A-DAO-[non-devs])
+   Follow this tutorial if you don't have to tools to run Ethereum on command line
  

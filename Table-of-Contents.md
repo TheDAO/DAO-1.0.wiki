@@ -23,6 +23,7 @@ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
     2. [MAINnet (Live Production Blockchain)](Mainnet)
 3. [Exchanges](Exchanges)
 4. [Over The Counter / OTC](OTC)
+5. [Low Resistance] (Low-Resistance)
 5. [Pre-Sales](Pre-Sales)
 6. [Tracking your ETH transactions](How-to-track-your-ETH-transactions)
 

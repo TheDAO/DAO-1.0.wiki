@@ -7,7 +7,7 @@ There are two "branches" of MIST: the first, the experimental MIST Browser (stil
 ### TL;DR version
 
 1. Go to Download page: https://github.com/ethereum/mist/releases
-1. Download the latest package for the operating system of your choice
+1. Download the latest package of the MIST wallet for the operating system of your choice
 1. Unzip the contents of the archive
 1. Start the executable (Ethereum-Wallet)
 

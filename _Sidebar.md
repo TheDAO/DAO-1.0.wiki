@@ -1,3 +1,4 @@
+- [Table of Contents](Table-of-Contents)
 - [Wiki Home](https://github.com/slockit/DAO/wiki)
 - [DAO Deployment](How-To-Deploy-A-DAO)
 - [Proposal Creation](How-to-create-a-proposal)

@@ -1,0 +1,19 @@
+### Installation instructions
+
+Detailled and up-to-date information on installing MIST can be found in the MIST repository on git: 
+https://github.com/ethereum/mist
+
+### TL;DR version
+
+1. Go to Download page: https://github.com/ethereum/mist/releases
+1. Download the latest package for the operating system of your choice
+1. Unzip the contents of the archive
+1. Start the executable (Ethereum-Wallet)
+
+MIST will start an instance of geth in the background. geth connects to the ethereum network and syncs with the blockchain. 
+If this is the first time you downloaded MIST, geth will download the whole blockchain database. Depending on your computer hardware and bandwidth this can take some hours. So be patient!
+
+### First start of MIST
+
+After starting the executable, a splash screen will appear. You can click on "Skip peer search" to start the application directly, otherwise you will have to wait until the database is synced. After some time, a progress bar appears and you can watch the download progress.
+

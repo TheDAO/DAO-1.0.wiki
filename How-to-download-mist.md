@@ -1,7 +1,8 @@
 ### Installation instructions
 
 Detailled and up-to-date information on installing MIST can be found in the MIST repository on git: 
-https://github.com/ethereum/mist
+https://github.com/ethereum/mist. 
+There are two "branches" of MIST: the first, the experimental MIST Browser (still in developement, current version 0.3.6) is an environment to launch DApps; the second is the MIST Wallet. You will need the MIST Wallet. 
 
 ### TL;DR version
 

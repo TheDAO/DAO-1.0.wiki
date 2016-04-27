@@ -14,9 +14,11 @@ You could also manually add the wallet contracts back at any time, obviously, bu
 You want to store the keystore files in multiple locations & multiple physical locations. Keep in mind, you must prevent loss of both the keystore file and password due to loss or failure of you hard drive, USB drive, or whatever method you are using to back up. You also must keep in mind physical loss / damage of an entire area (think fire or flood).
 
 It is recommended to store backups in three places: 
+
 1. On your computer. 
 1. On a USB in your apartment but in a different room than your computer. 
 1. On a USB at a different location. 
+
 You can additionally use a cold storage wallet - a paper wallet which is printed, but there is no paper option directly from Mist.
 
 This way if my house burns down, I still have my accounts. If my HDD crashes, I still have my accounts.

@@ -1,6 +1,6 @@
 ### THE KIT TO PARTICIPATE
 
-1. [Getting started with Mist Wallet](How-to-download-mist) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
+1. [Getting started with Mist Wallet](Getting-started-with-Mist-Wallet) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
 1. [MIST in a nutshell](MIST-in-a-nutshell) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg) 
     1. [Creating an account](How-to-create-an-account) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
     1. [Adding a token](How-to-add-a-token) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)

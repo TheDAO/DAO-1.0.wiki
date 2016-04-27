@@ -2,5 +2,5 @@ Each site providing tracking mechanisms have their own layout and their own styl
 * [Etherscan](https://etherscan.io/) | [Etherscan API](https://etherscan.io/apis)    
 They support both GET/POST requests and a rate limit of 300 request/min or 5 requests/sec    
 * [Etherchain](https://etherchain.org/) | [The etherchain API](https://etherchain.org/documentation/api/)    
-The etherchain API is free to use. If someone abuses the API they will introduce a rate limiting system. The API is still in Beta, so don't build applications that fully rely on it. The API endpoint is CORS enabled.    
+The etherchain API is free to use. If someone abuses the API they will introduce a rate limiting system. The API is still in Beta, they recommend that you do not build applications that fully rely on it. The API endpoint is CORS enabled.    
 * [Ether Camp](https://live.ether.camp/transactions)  

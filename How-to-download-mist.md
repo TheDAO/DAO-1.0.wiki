@@ -1,4 +1,4 @@
-![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-red.svg)
+![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
 
 ### Installation instructions
 

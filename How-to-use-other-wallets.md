@@ -1,4 +1,4 @@
-![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
+![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
 
 **Other wallets**
 

@@ -1,3 +1,4 @@
+![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
 A Proposal is used to propose a DAO transaction or to propose a split of the DAO (by choosing a new Curator).
 This is done by calling the `NewProposal` function, which has 6 parameters that need to be set:
 

@@ -15,7 +15,8 @@ This wiki aims to be the most comprehensive and accurate guide to the Standard D
 The knowledge has been carried together from various sources, namely the daohub.org, the slock.it slack channels, slock.it subreddits and other. Because many people have contributed, its not in every case possible to determine the first or original source, so we will not credit anybody by name for a certain contribution.
 
 This is work in progress. To give you a hint we will add a badge on pages which are still in heavy developement. Pages which are quality assured will also be marked with a badge.
-- Pages which are in progress: ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-red.svg)
+- Pages which are just a stub - feel free to make a start!: ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
+- Pages which are in progress: ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
 - Pages which are reliable and quality assured: ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg) 
 
 ### DISCLAIMER

@@ -1,3 +1,5 @@
+![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-red.svg)
+
 ### Installation instructions
 
 Detailled and up-to-date information on installing MIST can be found in the MIST repository on git: 

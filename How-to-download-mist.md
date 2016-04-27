@@ -12,6 +12,7 @@ There are two "branches" of MIST: the first, the experimental MIST Browser (stil
 1. Download the latest package of the MIST wallet for the operating system of your choice
 1. Unzip the contents of the archive
 1. Start the executable (Ethereum-Wallet)
+1. Synchronize with the Morden test-network
 
 MIST will start an instance of geth in the background. geth connects to the ethereum network and syncs with the blockchain. 
 If this is the first time you downloaded MIST, geth will download the whole blockchain database. Depending on your computer hardware and bandwidth this can take some hours. So be patient!

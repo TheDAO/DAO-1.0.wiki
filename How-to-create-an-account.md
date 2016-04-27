@@ -1,17 +1,32 @@
-![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
+![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-red.svg)
+
+There are several ways to create a new account.
+
+## MIST Wallet
+### GUI Hotkey
+
+In the Mist GUI, just hit Ctrl + N to open the "Create account" dialogue.
+Enter a new password and you're done.
+
+### GUI via Menu
+
+The same function can be called via the Menubar: Accounts > New account
+
+## Online Tools
+
+[MyEtherWallet](https://www.myetherwallet.com/) has some nice functions to generate single or bulk wallets. You can use these wallets as cold wallets too. MyEtherWallet is client-side-only, the private keys displayed will not be transfered anywhere and will not be stored. So you have to store them or print the codes. 
+
+## geth
+geth is the ethereum node, writen in go-lang. The MIST Wallet uses the geth API for all functions.
 
 ### Terminal
 
-`geth account new`
+In a terminal , just execute `geth account new` to create a new account. The account will be recognized by MIST. 
 
 ### geth CLI
 
-`personal.newAccount("passphrase")`
+You can also start geth in command line mode via `geth console`. 
+From the command line, you have access to the javascript API. 
+You can create an account with the command `personal.newAccount("passphrase")`. 
 
-### Hotkey
-
-Ctrl + N
-
-### GUI
-
-Accounts > New account
+Detailled description of the javascript API can be found [here](https://github.com/ethereum/go-ethereum/wiki)

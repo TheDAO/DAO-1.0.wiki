@@ -13,10 +13,6 @@ Enter a new password and you're done.
 
 The same function can be called via the Menubar: Accounts > New account
 
-## Online Tools
-
-[MyEtherWallet](https://www.myetherwallet.com/) has some nice functions to generate single or bulk wallets. You can use these wallets as cold wallets too. MyEtherWallet is client-side-only, the private keys displayed will not be transfered anywhere and will not be stored. So you have to store them or print the codes. 
-
 ## geth
 geth is the ethereum node, writen in go-lang. The MIST Wallet uses the geth API for all functions.
 
@@ -30,4 +26,8 @@ You can start geth via command line with `geth console`.
 From the command line, you can create an account with the command 
 `personal.newAccount("passphrase")`. 
 
-For further information about managing your accounts look found [here](https://github.com/ethereum/go-ethereum/wiki/Managing-Your-Accounts)
+For further information about managing your accounts with geth look [here](https://github.com/ethereum/go-ethereum/wiki/Managing-Your-Accounts)
+
+## Online Tools
+
+[MyEtherWallet](https://www.myetherwallet.com/) has some nice functions to generate single or bulk wallets. You can use these wallets as cold wallets too. MyEtherWallet is client-side-only, the private keys displayed will not be transfered anywhere and will not be stored. So you have to store them or print the codes. 

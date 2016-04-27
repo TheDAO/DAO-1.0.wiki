@@ -15,6 +15,7 @@ The same function can be called via the Menubar: Accounts > New account
 
 ## geth
 geth is the ethereum node, writen in go-lang. The MIST Wallet uses the geth API for all functions.
+For further information about managing your accounts with geth look [here](https://github.com/ethereum/go-ethereum/wiki/Managing-Your-Accounts)
 
 ### Terminal
 
@@ -25,8 +26,6 @@ In a terminal , just execute `geth account new` to create a new account. The acc
 You can start geth via command line with `geth console`. 
 From the command line, you can create an account with the command 
 `personal.newAccount("passphrase")`. 
-
-For further information about managing your accounts with geth look [here](https://github.com/ethereum/go-ethereum/wiki/Managing-Your-Accounts)
 
 ## Online Tools
 

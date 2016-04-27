@@ -1,5 +1,8 @@
 ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
 
+To add a token to the watchlist of the MIST Wallet, you have to know the address of the token contract.
+Watching a token does not have any effect on the blockchain, its just watching!
+
 As an example, we'll show how to watch a token with the Ethereum Foundations Unicorn token. More information on the background of the token can be found on the [Ethereum Homepage](https://www.ethereum.org/donate).
 
 To add the Unicorn Token to your watch list, the following steps are necessary: 

@@ -8,7 +8,7 @@
     1. [Back up your Wallet and Password](How-to-backup-your-wallet-and-password) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
     1. [Upgrade / Downgrade your Wallet](How-to-upgrade-and-downgrade-your-wallet) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
 1. [Import private keys](How-to-import-private-keys) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
-1. [Other Wallets](How-to-use-other-wallets) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
+1. [Other Wallets](How-to-use-other-wallets) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
 
 ### BUY / SELL / HOLD ETHER
 

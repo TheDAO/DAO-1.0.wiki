@@ -1,3 +1,5 @@
+![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-red.svg)
+
 Each of the following Exchanges appear in the Top 10:-    
 
 * [Poloniex] (https://poloniex.com/) - US based    

@@ -1,3 +1,5 @@
+![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
+
 ### Voting
 
 Every token holder can vote on a proposal by calling the `vote` function.

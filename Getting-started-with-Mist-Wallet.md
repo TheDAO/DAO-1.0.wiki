@@ -14,6 +14,8 @@ There are two "branches" of MIST: the first, the experimental MIST Browser (stil
 1. Start the executable (Ethereum-Wallet)
 1. Synchronize with the Morden test-network
 
+![Moden Testnet](https://cdn-images-1.medium.com/max/960/0*qqI5Y9u7bvNVRu5r.png)
+
 ### Initial run of MIST
 
 After starting the executable, a splash screen will appear. You can click on "Skip peer search" to start the application directly, otherwise you will have to wait until geth downloads the entire blockchain database. Depending on your computer hardware and bandwidth this can take some hours.

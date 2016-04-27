@@ -1,3 +1,5 @@
+![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
+
 The DAO code has implemented the Standard Token: https://github.com/ethereum/EIPs/issues/20
 
 ### Creation

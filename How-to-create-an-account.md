@@ -3,7 +3,8 @@
 There are several ways to create a new account.
 
 ## MIST Wallet
-### GUI Hotkey
+![New account](https://cdn-images-1.medium.com/max/960/0*1Jc13YDTl-eWfpzk.png)
+### GUI via Hotkey
 
 In the Mist GUI, just hit Ctrl + N to open the "Create account" dialogue.
 Enter a new password and you're done.
@@ -25,8 +26,8 @@ In a terminal , just execute `geth account new` to create a new account. The acc
 
 ### geth CLI
 
-You can also start geth in command line mode via `geth console`. 
-From the command line, you have access to the javascript API. 
-You can create an account with the command `personal.newAccount("passphrase")`. 
+You can start geth via command line with `geth console`. 
+From the command line, you can create an account with the command 
+`personal.newAccount("passphrase")`. 
 
-Detailled description of the javascript API can be found [here](https://github.com/ethereum/go-ethereum/wiki)
+For further information about managing your accounts look found [here](https://github.com/ethereum/go-ethereum/wiki/Managing-Your-Accounts)

@@ -14,9 +14,10 @@ There are two "branches" of MIST: the first, the experimental MIST Browser (stil
 1. Start the executable (Ethereum-Wallet)
 1. Synchronize with the Morden test-network
 
-MIST will start an instance of geth in the background. geth connects to the ethereum network and syncs with the blockchain. 
-If this is the first time you downloaded MIST, geth will download the whole blockchain database. Depending on your computer hardware and bandwidth this can take some hours. So be patient!
+### Initial run of MIST
 
-### First start of MIST and attaching to Morden
+After starting the executable, a splash screen will appear. You can click on "Skip peer search" to start the application directly, otherwise you will have to wait until geth downloads the entire blockchain database. Depending on your computer hardware and bandwidth this can take some hours.
 
-After starting the executable, a splash screen will appear. You can click on "Skip peer search" to start the application directly, otherwise you will have to wait until the database is synced. You will want to be certain you are on the Morden blockchain, which is the default testnet for the Ethereum Foundation, via the menu at Develop > Network > Testnet(Morden). After some time, a progress bar appears and you can watch the synchronization progress as it downloads all missing blocks (about 825,000 at the time of this writing).
+### Morden
+
+Current development is being done on the Morden blockchain, which is the official test-network of the Ethereum Foundation. Select the option via the menu at Develop > Network > Testnet(Morden). After some time, a progress bar appears and you can watch the synchronization progress as it downloads all missing blocks (about 825,000 at the time of this writing). So be patient!

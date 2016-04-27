@@ -1,3 +1,16 @@
+### What you can find - what you can expect
+
+This wiki aims to be the most comprehensive and accurate guide to the Standard DAO Framework:
+- complete
+- accurate
+- reliable
+
+The knowledge has been carried together from various sources, namely the daohub.org, the slock.it slack channels, slock.it subreddits and other. Because many people have contributed, its not in every case possible to determine the first or original source, so we will not credit anybody by name for a certain contribution.
+
+This is work in progress. To give you a hint we will add a badge on pages which are still in heavy developement. Pages which are quality assured will also be marked with a badge.
+- Pages which are in progress: ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-red.svg)
+- Pages which are reliable and quality assured: ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg) 
+
 ### DISCLAIMER
 All of this is provided in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of

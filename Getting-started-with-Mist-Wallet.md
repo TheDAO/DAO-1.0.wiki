@@ -12,9 +12,9 @@ There are two "branches" of MIST: the first, the experimental MIST Browser (stil
 1. Download the latest package of the MIST wallet for the operating system of your choice
 1. Unzip the contents of the archive
 1. Start the executable (Ethereum-Wallet)
-1. Synchronize with the Morden test-network
+1. Synchronize with the Main Network (Homestead)
 
-![Moden Testnet](https://cdn-images-1.medium.com/max/960/0*qqI5Y9u7bvNVRu5r.png)
+![Main Network (Homestead)](https://cdn-images-1.medium.com/max/960/0*qqI5Y9u7bvNVRu5r.png)
 
 ### Initial run of MIST
 

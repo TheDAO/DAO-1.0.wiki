@@ -1,4 +1,4 @@
-![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
+![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
 
 On Testnet, it is quite easy to obtain free ether, as there are so called "faucets" where you can receive free test ether.
 

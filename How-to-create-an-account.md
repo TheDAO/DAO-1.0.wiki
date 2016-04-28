@@ -2,7 +2,7 @@
 
 There are several ways to create a new account. 
 
-**Please be aware that accounts on the Main Network and the testnet (Morden) are separate. If you don't want to test, you need only accounts on the Main Network **
+**Please be aware that accounts on the Main Network and the testnet (Morden) are separate. If you don't want to test, you need only accounts on the Main Network**
 
 ## MIST Wallet
 ![New account](https://cdn-images-1.medium.com/max/960/0*1Jc13YDTl-eWfpzk.png)

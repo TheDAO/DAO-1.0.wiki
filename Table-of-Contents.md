@@ -3,7 +3,7 @@
 1. [Getting started with Mist Wallet](Getting-started-with-Mist-Wallet) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
     1. [Creating an account](How-to-create-an-account) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
     1. [Adding a token](How-to-add-a-token) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
-    1. [Adding and watching a contract](How-to-add-a-contract) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
+    1. [Adding and watching a contract](How-to-add-a-contract) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)di
     1. [Back up your Wallet and Password](How-to-backup-your-wallet-and-password) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
     1. [Upgrade / Downgrade your Wallet](How-to-upgrade-and-downgrade-your-wallet) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)
 1. [Import private keys](How-to-import-private-keys) ![DAO Wiki - Reliable](https://img.shields.io/badge/DAO_Wiki-Reliable-green.svg)
@@ -23,7 +23,7 @@
 
 ### THE DAO
 
-1. [DAO In a nutshell](Dao-in-a-nutshell) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
+1. [DAO In a nutshell](Dao-in-a-nutshell) [DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)    
     1. [Basic structure](Basic-structure-of-the-DAO) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
     1. [Main functions](Main-functions-of-the-DAO) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
 1. [In-depth explanations of the core concepts of the DAO](Core-concepts-of-the-DAO) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)

@@ -10,7 +10,7 @@ A DAO may be established with a view to raising or investing / managing funds ra
 
 * The ownership of these tokens can be transferred to other accounts using transactions on the Ethereum blockchain as soon as the funding period is over.
 
-* The DAO purely manages funds, it exists purely in the ether. In itself, it does not build a product, write code or develop hardware. It requires contractors(s) to accomplish these and other goals. Contractors are hired when their proposal to the DAO is approved.
+* The DAO purely manages funds, it exists purely in the ether. In itself, it does not build a product, write code or develop hardware. It requires contractor(s) to accomplish these and other goals. Contractors are hired when their proposal to the DAO is approved.
 
 * Every member of the DAO is allowed to submit proposals to spend a portion of the total ether raised, denoted by transfer, on funding projects.
 

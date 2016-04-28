@@ -14,4 +14,17 @@ A DAO may be established with a view to raising or investing / managing funds ra
 
 * Every member of the DAO is allowed to submit proposals to spend a portion of the total ether raised, denoted by transfer, on funding projects.
 
-* Members of the DAO cast votes weighted by the amount of tokens they control. Tokens are divisible, indistinguishable, fungible and can easily be transferred between accounts. Within the contracts, the individual actions of members, cannot be directly determined.
+* Members of the DAO cast votes weighted by the amount of tokens they control. Tokens are divisible, indistinguishable, fungible and can easily be transferred between accounts. Within the contracts, the individual actions of members, cannot be directly determined.   
+
+### An important (r)evolutionary step   
+
+The DAO structure is a most important (r)evolutionary step:-
+
+* it allows the DAO Token holders to control 100% of funds from day one
+* it is immutable code-wise
+* it removes the layers of intermediaries
+* it negates Government, corporate & community paralysis due to corruption & ineptitude
+
+
+###References
+(See the Christoph Jentzsch White Paper https://download.slock.it/public/DAO/WhitePaper.pdf) for a description of the implementation of a Decentralized Autonomous Organization in extended detail.

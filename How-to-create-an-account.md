@@ -19,13 +19,12 @@ For further information about managing your accounts with geth look [here](https
 
 ### Terminal
 
-In a terminal , just execute `geth account new` to create a new account. The account will be recognized by MIST. 
+In a terminal, just execute `geth account new` to create a new account. The account will be recognized within MIST. 
 
 ### geth CLI
 
 You can start geth via command line with `geth console`. 
-From the command line, you can create an account with the command 
-`personal.newAccount("passphrase")`. 
+Once in geth, you can create an account using the command `personal.newAccount("passphrase")`. 
 
 ## Online Tools
 

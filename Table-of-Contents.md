@@ -23,7 +23,7 @@
 
 ### THE DAO
 
-1. [DAO In a nutshell](Dao-in-a-nutshell) [DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)    
+1. [DAO In a nutshell](Dao-in-a-nutshell) ![DAO Wiki - In Progress](https://img.shields.io/badge/DAO_Wiki-In_Progress-orange.svg)    
     1. [Basic structure](Basic-structure-of-the-DAO) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
     1. [Main functions](Main-functions-of-the-DAO) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)
 1. [In-depth explanations of the core concepts of the DAO](Core-concepts-of-the-DAO) ![DAO Wiki - Stub](https://img.shields.io/badge/DAO_Wiki-Stub-red.svg)

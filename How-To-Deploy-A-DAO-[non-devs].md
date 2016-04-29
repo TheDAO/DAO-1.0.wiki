@@ -51,7 +51,7 @@ In step 3, the Ethereum Wallet compiled your DAO contract, but your DAO is not y
 
 On the right side you can pick a contract to be deployed. Choose `DAO_Creator` and scroll down to click the blue "Deploy" button. This will deploy the `DAO_Creator` contract to the blockchain. After the block with this transaction is mined, the address of the contract can be seen as the receiver in the "latest transaction" list (by clicking on the identicon of the address). Please copy this address and store it. I stored mine commented out at the top of the text file that holds my merged DAO smart contracts.
 
-Alternativly, you can us the DAO_Creator at 0x4a574510C7014E4AE985403536074ABE582AdfC8 (this is for version 1.0 of the contracts)
+Alternatively, you can us the DAO_Creator at 0x4a574510C7014E4AE985403536074ABE582AdfC8 (this is for version 1.0 of the contracts)
 
 ##5. Deploy the DAO: Repeat Steps 3 and 4.
 

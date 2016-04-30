@@ -13,3 +13,16 @@ solc --abi DAO.sol
 ```
 
 In [this](https://github.com/slockit/DAO/tree/master/deploy/interface) page you can find 3 different versions of that interface. The [full](https://raw.githubusercontent.com/slockit/DAO/master/deploy/interface/full.json) interface contains all the possible ways to interact with the DAO but there is also a [minimal](https://raw.githubusercontent.com/slockit/DAO/master/deploy/interface/minimal.json) version with only the minimum required functions someone may need to participate in the DAO sale and proposal voting.
+
+## Verifying the DAO code
+
+In this section we will see how to verify the actual DAO that got deployed using the version 1.0 of the source code.
+
+### Constructor arguments
+
+ - curator: `0xda4a4626d3e16e094de3225a751aab7128e96526`
+ - daoCreator: `0x05F65ab88Dc474A83A98994291c7a0abd13c9aE1`
+ - proposalDeposit: `2000000000000000000`
+ - minTokensToCreate: `50000000000000000000000`
+ - closingTime: `1464426000`
+ - privateCreation: `0`

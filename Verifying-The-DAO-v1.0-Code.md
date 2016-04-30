@@ -54,4 +54,4 @@ Whichever method you used, you should make sure that the deployed bytecode match
 If you don't know how to do this, a simple way would be to put the above bytecode in one file, put the bytecode you want to compare it with in another and then from any Linux/Macos system run:
 `diff myByteCode.txt targetByteCode.txt`
 
-If the above command returns no discrepancies then you can be certain that the bytecodes match,
+If the above command returns no discrepancies then you can be certain that the bytecodes match.

@@ -6,7 +6,7 @@ The source code of that version is set and frozen as the [contents](https://gith
 
 ## The JSON interface of the DAO
 
-The JSON interface of the DAO is the interface you will be needing to interact with the contract from the Mist wallet or indeed any other Ethereum application.It can be generated in many ways but the most sure is to use the solidity compiler.
+The JSON interface of the DAO is the interface you will be needing to interact with the contract from the Mist wallet or indeed any other Ethereum application.It can be generated in many ways but the most direct one is using the solidity compiler.
 
 ```
 solc --abi DAO.sol

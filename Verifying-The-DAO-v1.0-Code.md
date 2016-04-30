@@ -39,9 +39,11 @@ This code was used to deploy the DAO with the solidity compiler that is included
 
 ### Deployed Bytecode
 
-After the contract has been deployed in the ethereum network you can always verify that the deployed code of an ethereum address is indeed the right code corresponding to the DAO with the 1.0 version. You can always retrieve the code of an address using [web3.js](https://github.com/ethereum/web3.js) function `web3.eth.getCode()`. 
+The contract address chosen by the community is: `0xBB9bc244D798123fDe783fCc1C72d3Bb8C189413` as can be seen in the [daohub forums](https://forum.daohub.org/t/the-creation-has-begun/592).
 
-If you don't want to use web3.js you can also use a blockchain explorer like [Ether Camp](https://live.ether.camp/) and check the code of the address.
+After the contract has been deployed in the ethereum network you can always verify that the deployed code of an ethereum address is indeed the right code corresponding to the DAO with the 1.0 version. You can always retrieve the code of an address using [web3.js](https://github.com/ethereum/web3.js) function `web3.eth.getCode(0xBB9bc244D798123fDe783fCc1C72d3Bb8C189413)`. 
+
+If you don't want to use web3.js you can also use a blockchain explorer like [Ether Camp](https://live.ether.camp/) and check the code of the [address](https://live.ether.camp/account/BB9bc244D798123fDe783fCc1C72d3Bb8C189413).
 
 ![Verifying Code from a blockchain explorer](http://i.imgur.com/N1uq6tM.png)
 

@@ -39,7 +39,7 @@ We originally wanted to let the community deploy The DAO and then just check the
 The DAO has been deployed with the following values for the constructor arguments:
 
  - curator: `0xda4a4626d3e16e094de3225a751aab7128e96526`
- - daoCreator: `0x05F65ab88Dc474A83A98994291c7a0abd13c9aE1`
+ - daoCreator: `0x4a574510c7014e4ae985403536074abe582adfc8`
  - proposalDeposit: `2000000000000000000`
  - minTokensToCreate: `50000000000000000000000`
  - closingTime: `1464426000`

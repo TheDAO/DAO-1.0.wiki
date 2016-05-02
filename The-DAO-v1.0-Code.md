@@ -33,7 +33,7 @@ In this section we will see how to verify the actual DAO that got deployed using
 
 At the time of deployment, it was discovered that the solidity compiler is not deterministic. AST nodes are identified by their raw pointers. So if we iterate over data structures, different raw pointers might result in a different iteration order.
 
-We originally wanted to let the community deploy it and then just check the bytecode, but this was not possible at the moment of deployment. So instead we provided a fixed transaction bytecode.
+We originally wanted to let the community deploy The DAO and then just check the bytecode, but this was not possible at the moment of deployment. So instead a fixed transaction bytecode was provided for the community to deploy.
 
 ### Constructor arguments
 The DAO has been deployed with the following values for the constructor arguments:

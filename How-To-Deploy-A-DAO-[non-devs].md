@@ -18,7 +18,7 @@ Other blog posts that will help you understand the inner workings of the DAO are
 
 ##1. Gather the information you will need to Deploy your DAO.
 
-For your first DAO, it is always best to practice on the testnet, but ether way, if you are deploying a practice DAO for fun or a DAO to start your own country, you will need to decide the following instantiating inputs for your DAO before you begin. 
+For your first DAO, it is always best to practice on the testnet, but either way, if you are deploying a practice DAO for fun or a DAO to start your own country, you will need to decide the following instantiating inputs for your DAO before you begin. 
 
 1. `curator` The Ethereum address of the Curator for your DAO (typically a multisig wallet contract)
 2. `proposal deposit` The amount (in wei) to be paid as a deposit for a proposal. After a vote in the community Slack channel, it was decided that 2 Ether (`2 * 10^18` wei) would be a reasonable number to start with, this can be changed by the DAO later through a proposal.

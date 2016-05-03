@@ -19,6 +19,8 @@ This is particular useful when sending ether stored by an exchange, who typicall
 
 ### Transfer
 
+NOTE: During the Creation phase, tokens cannot be transferred between accounts.
+
 The latest version of the Mist Wallet (https://github.com/ethereum/mist/releases) support standard Token. You can simply use the "watch token" feature, and enter the address of the DAO contract, a freely given name and the decimals for the token. In the white paper the decimal is defined as 16. This means, one DAO token is defined as `10^16` base unit tokens. Similar to ether being `10^18` Wei (the base unit in ethereum).
 You can then use the Mist Wallet to send tokens (see Mist Wallet documentation).
 

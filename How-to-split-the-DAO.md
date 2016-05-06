@@ -4,7 +4,7 @@
 
 In the case a single token holder, or a group of token holders, does not a agree with decisions by the curator and following proposals to a certain address, he can split off the original DAO to a new DAO. This mechanism is primarily to avoid the "Majority robbing the minority attack" described in section 4 in the white paper.
 
-This process will destroy all his tokens and move his portion of the Ether owned by the original DAO and his portion of the `rewardTokens` (used to retrieve his portion of the future rewards) to the new DAO.
+This process will destroy all his tokens and move his portion of the Ether (note: the `extraBalance` is not part of that) owned by the original DAO and his portion of the `rewardTokens` (used to retrieve his portion of the future rewards) to the new DAO. 
 
 After completion, this can not be undone! Everyone participating in a split should know exactly what he is doing in order to avoid any losses.
 

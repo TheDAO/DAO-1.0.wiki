@@ -35,6 +35,8 @@ At the time of deployment, it was discovered that the solidity compiler is not d
 
 We originally wanted to let the community deploy The DAO and then just check the bytecode, but this was not possible at the moment of deployment. So instead a fixed transaction bytecode was provided for the community to deploy.
 
+Still the community came together and found a way to verify the transaction bytecode despite the compiler flaw. You can read all about it in [this](https://blog.daohub.org/daohub-verification-of-0xbb9bc244d798123fde783fcc1c72d3bb8c189413-d755317ee724#.6kctbi8cn) blogpost.
+
 ### Constructor arguments
 The DAO has been deployed with the following values for the constructor arguments:
 

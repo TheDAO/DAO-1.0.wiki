@@ -1,5 +1,5 @@
 - [Table of Contents](Table-of-Contents)
-- [Wiki Home](https://github.com/slockit/DAO/wiki)
+- [Wiki Home](https://github.com/TheDAO/DAO-1.0/wiki)
 - [Watch the DAO in Mist](Watching-the-DAO-contract-in-Mist)
 - [DAO v1.0 Verification and JSON](The-DAO-v1.0-Code)
 - [DAO Deployment](How-To-Deploy-A-DAO)

@@ -1,31 +1,32 @@
-My first pass a a proposal for an Decentralized Autonomous Web solution for "The DAO" & to generate external profits from the DAW technology that gets developed via "reserved" tokens.
+Proposal for an Decentralized Autonomous Web (DAW) solution for "The DAO" & to generate external profits from the DAW technology that gets developed via "reserved" tokens.
 
-V0.1 of DAW Proposal - based on TheDefGuy's Original Call-to-Action (C2A):
+V0.2 of DAW Proposal - based on TheDefGuy's Original Call-to-Action (C2A):
 
 Intro:
 The DAO requires a web & collaboration solution, similar to: daohub.org in terms of features & scope, which has the following properties:
 
 Has minimal to no counter-party threats
-Cannot be censored
-Has no single point of failure (SPOF)
-Scales elastically based upon demand (similar to p2p architecture)
-Does not rely on a single vendor
-Is opensource
-Has a token solution in which a portion of tokens are reserved for developers & The DAO funders
-Problem Statement:
-Currently the DAO web & collaboration system hosted by a generious few members on centralized web technology & hosting. This creates numerious risks for the DAO including but not limited to:
+* Cannot be censored
+* Has no single point of failure (SPOF)
+* Scales elastically based upon demand (similar to p2p architecture)
+* Does not rely on a single vendor
+* Is opensource
+* Has a token solution in which a portion of tokens are reserved for developers & The DAO funders
+* Problem Statement:
+* Currently the DAO web & collaboration system hosted by a generous few members on centralized web technology & hosting. 
 
-Counter-party threats (Government)
-Censoring (by curators or others)
-Availability issues (centralized points of failure)
-Costs to a single contractor, etc....
-Solution:
-Enlist a contracted entity to build a p2p web & collaboration solution, for the DAO, which can then be leveraged by others & incentivized by tokens to ensure peer availability. Similar to:
+* This creates numerous risks for the DAO including but not limited to:
+* Counter-party threats (Government)
+* Censoring (by curators or others)
+* Availability issues (centralized points of failure)
+* Costs to a single contractor, etc....
+* Solution:
+* Enlist a contracted entity to build a p2p web & collaboration solution, for the DAO, which can then be leveraged by others & incentivized by tokens to ensure peer availability. Similar to:
 
-https://freenetproject.org1
-http://getaether.net/
-https://zeronet.io/
-A traditional http entry node which links to our p2p web stack to ensure easy accessibility for new comers to The DAO.
+* https://freenetproject.org1
+* http://getaether.net/
+* https://zeronet.io/
+* A traditional http entry node which links to our p2p web stack to ensure easy accessibility for new comers to The DAO.
 
 Traction:
 * See this thread for demand from within the DAO. 

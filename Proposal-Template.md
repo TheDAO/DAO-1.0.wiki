@@ -21,7 +21,7 @@ This creates numerous risks for the DAO including but not limited to:
 * Costs to a single contractor, etc....
 * Solution:
 * Enlist a contracted entity to build a p2p web & collaboration solution, for the DAO, which can then be leveraged by others & incentivized by tokens to ensure peer availability. Similar to:
-* https://freenetproject.org1
+* https://freenetproject.org
 * http://getaether.net/
 * https://zeronet.io/
 * A traditional http entry node which links to our p2p web stack to ensure easy accessibility for new comers to The DAO.

@@ -1,6 +1,10 @@
+**PREAMBLE**
+V1.0 should have enough depth to make an investment decision & get a more detailed execution plan from our contractors. If there is not extensive development work, then this proposal should fulfill most criteria required to make a decision for investment. 
+
+**Below is both the template & an example proposal:**
 Proposal for an Decentralized Autonomous Web (DAW) solution for "The DAO" & to generate external profits from the DAW technology that gets developed via "reserved" tokens.
 
-**V0.2 of DAW Proposal - based on TheDefGuy's Original Call-to-Action (C2A):**
+**V0.2 Proposal Template - EXAMPLE: DAW Proposal - based on TheDefGuy's Original Call-to-Action (C2A):**
 
 **Intro:**
 The DAO requires a web & collaboration solution, similar to: daohub.org in terms of features & scope, which has the following properties:

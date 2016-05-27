@@ -22,4 +22,4 @@ This is work in progress. To give you a hint we will add a badge on pages which 
 ### DISCLAIMER
 All of this is provided in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+MERCHANT-ABILITY or FITNESS FOR A PARTICULAR PURPOSE.
